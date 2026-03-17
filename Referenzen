@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Referenzen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>Meine Baufirma</h2>
+    <ul>
+        <li><a href="index.html">Startseite</a></li>
+        <li><a href="referenzen.html">Referenzen</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+</nav>
+
+<h1>Unsere Referenzen</h1>
+
+<div class="projekt">
+    <img src="images/projekt1.jpg" alt="Projekt 1">
+    <h2>Einfamilienhaus Zürich</h2>
+    <p>Neubau eines modernen Einfamilienhauses mit nachhaltigen Materialien.</p>
+</div>
+
+<div class="projekt">
+    <img src="images/projekt2.jpg" alt="Projekt 2">
+    <h2>Umbau Wohnung</h2>
+    <p>Komplette Renovation einer Stadtwohnung inklusive Küche und Bad.</p>
+</div>
+
+<div class="projekt">
+    <img src="images/projekt3.jpg" alt="Projekt 3">
+    <h2>Gewerbebau</h2>
+    <p>Errichtung eines Bürogebäudes mit moderner Architektur.</p>
+</div>
+
+</body>
+</html>
